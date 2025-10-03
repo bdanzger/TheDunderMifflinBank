@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunder Mifflin Bank - Member Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <h1 class="company-name">DUNDER MIFFLIN</h1>
+                <p class="tagline">BANK DIVISION</p>
+                <p class="subtitle">"Limitless Paper in a Paperless World... Now with Banking!"</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="form-container">
+                <h2>Bank Membership Application</h2>
+                <p class="form-description">Join the Dunder Mifflin family of financial services!</p>
+                
+                <form id="applicationForm" class="application-form">
+                    <!-- Personal Information -->
+                    <fieldset class="form-section">
+                        <legend>Personal Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="error-message" id="firstNameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="error-message" id="lastNameError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phoneNumber">Phone Number *</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" required>
+                            <span class="error-message" id="phoneNumberError"></span>
+                            <small class="help-text">Include area code</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dateOfBirth">Date of Birth *</label>
+                            <input type="text" id="dateOfBirth" name="dateOfBirth" required>
+                            <span class="error-message" id="dateOfBirthError"></span>
+                            <small class="help-text">Enter in MM/DD/YYYY format</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ssn">Social Security Number *</label>
+                            <input type="text" id="ssn" name="ssn" maxlength="9" required>
+                            <span class="error-message" id="ssnError"></span>
+                            <small class="help-text">9 digits, no dashes</small>
+                        </div>
+                    </fieldset>
+
+                    <!-- Address Information -->
+                    <fieldset class="form-section">
+                        <legend>Address Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="addressLine1">Address Line 1 *</label>
+                            <input type="text" id="addressLine1" name="addressLine1" required>
+                            <span class="error-message" id="addressLine1Error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="addressLine2">Address Line 2</label>
+                            <input type="text" id="addressLine2" name="addressLine2">
+                            <span class="error-message" id="addressLine2Error"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required>
+                                <span class="error-message" id="cityError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="state">State *</label>
+                                <input type="text" id="state" name="state" placeholder="NY" maxlength="2" required>
+                                <span class="error-message" id="stateError"></span>
+                                <small class="help-text">Two-letter code (e.g., NY, CA)</small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="zipCode">ZIP/Postal Code *</label>
+                                <input type="text" id="zipCode" name="zipCode" required>
+                                <span class="error-message" id="zipCodeError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <input type="text" id="country" name="country" value="US" readonly required>
+                                <span class="error-message" id="countryError"></span>
+                                <small class="help-text">Must be "US" for this application</small>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">Submit Application</button>
+                        <button type="reset" class="reset-btn">Clear Form</button>
+                    </div>
+                </form>
+
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Dunder Mifflin Bank Division</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
